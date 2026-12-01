@@ -18,7 +18,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7
     - name: Set up uv
-      uses: astral-sh/setup-uv@v10.3.3
+      uses: astral-sh/setup-uv@v10.4.0
       with:
         enable-cache: true
     - name: Install dependencies
@@ -54,7 +54,7 @@ jobs:
       if: runner.os == 'macOS'
       run: brew install portaudio
     - name: Set up uv
-      uses: astral-sh/setup-uv@v10.3.3
+      uses: astral-sh/setup-uv@v10.4.0
       with:
         python-version: ${{ matrix.python-version }}
         enable-cache: true
@@ -71,7 +71,7 @@ jobs:
         # setuptools-scm derives the version from the tag
         fetch-depth: 0
     - name: Set up uv
-      uses: astral-sh/setup-uv@v10.3.3
+      uses: astral-sh/setup-uv@v10.4.0
       with:
         python-version: "3.14"
         enable-cache: true
@@ -89,7 +89,7 @@ jobs:
         # setuptools-scm derives the version from the tag
         fetch-depth: 0
     - name: Set up uv
-      uses: astral-sh/setup-uv@v10.3.3
+      uses: astral-sh/setup-uv@v10.4.0
     - name: Build sdist and wheel
       run: uv build
     - name: Check distributions

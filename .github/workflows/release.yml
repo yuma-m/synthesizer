@@ -70,7 +70,7 @@ jobs:
         # setuptools-scm derives the version from the tag
         fetch-depth: 0
     - name: Set up uv
-      uses: astral-sh/setup-uv@v10.3.3
+      uses: astral-sh/setup-uv@v10.4.0
     - name: Build sdist and wheel
       run: uv build
     - name: Check distributions
