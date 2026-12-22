@@ -42,10 +42,9 @@ lint = [
     "scipy-stubs>=1.17.1.5",
 ]
 docs = [
-    # Sphinx 9 requires Python 3.12+; fall back to Sphinx 8.2 on Python 3.11
-    "sphinx>=8.2; python_version < '3.12'",
-    "sphinx>=9.1.0; python_version >= '3.12'",
-    "sphinx-rtd-theme>=3.1.0",
+    # Sphinx 9.2 (the first to allow docutils 0.23) requires Python 3.13+
+    "sphinx>=9.2.0; python_version >= '3.13'",
+    "sphinx-rtd-theme>=3.1.1; python_version >= '3.13'",
 ]
 dev = [{ include-group = "test" }, { include-group = "lint" }]
 
